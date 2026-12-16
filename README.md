@@ -12,7 +12,7 @@ Anonymous use is subject to a trial quota and a shared daily spend cap.
 
 ## ChatGPT and Codex directory package
 
-The OpenAI upload uses an [anonymous HTTPS relay](https://searchmaster-mcp.lovable.app/mcp). Download the current **searchmaster-openai-upload** artifact using the [directory build instructions](DISTRIBUTION.md#build-the-chatgpt-and-codex-upload). OpenAI received version 1.2.0 on November 27, 2026. All eight ChatGPT review cases are documented. The publisher portal showed In review on November 28. Directory publication is pending.
+The OpenAI upload uses an [anonymous HTTPS relay](https://searchmaster-mcp.lovable.app/mcp). Download the current **searchmaster-openai-upload** artifact using the [directory build instructions](DISTRIBUTION.md#build-the-chatgpt-and-codex-upload). OpenAI received version 1.2.0 on November 27, 2026. All eight ChatGPT review cases are documented. [SearchMaster 1.2.0 is available in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b0600b7e3f48191859f31ceb0b7ec6f). Select **Connect** on the listing to get started.
 
 ## Tools
 
